@@ -1,0 +1,122 @@
+[
+  {
+    "instruction": "count spaces in a sentence",
+    "response": "spaces = sentence.count(' ')"
+  },
+  {
+    "instruction": "reverse each word in a sentence",
+    "response": "result = ' '.join(w[::-1] for w in sentence.split())"
+  },
+  {
+    "instruction": "find the median of three numbers",
+    "response": "median = sorted([a, b, c])[1]"
+  },
+  {
+    "instruction": "convert minutes to hours and minutes",
+    "response": "hours, minutes = divmod(total_minutes, 60)"
+  },
+  {
+    "instruction": "check if a year is a leap year",
+    "response": "is_leap = year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)"
+  },
+  {
+    "instruction": "swap keys and values in a dictionary",
+    "response": "swapped = {v: k for k, v in d.items()}"
+  },
+  {
+    "instruction": "remove vowels from a string",
+    "response": "result = ''.join(c for c in text if c not in 'aeiouAEIOU')"
+  },
+  {
+    "instruction": "compute the average of a list of grades",
+    "response": "average = sum(grades) / len(grades)"
+  },
+  {
+    "instruction": "print a multiplication table for 7",
+    "response": "for i in range(1, 11):\n    print(f'7 x {i} = {7 * i}')"
+  },
+  {
+    "instruction": "capitalize every word in a title",
+    "response": "title = title.title()"
+  },
+  {
+    "instruction": "rotate a list left by two positions",
+    "response": "rotated = items[2:] + items[:2]"
+  },
+  {
+    "instruction": "count words longer than five letters",
+    "response": "count = len([w for w in text.split() if len(w) > 5])"
+  },
+  {
+    "instruction": "convert a list of strings to integers",
+    "response": "numbers = [int(s) for s in strings]"
+  },
+  {
+    "instruction": "find the index of the maximum value",
+    "response": "idx = values.index(max(values))"
+  },
+  {
+    "instruction": "map each name to its length",
+    "response": "lengths = {name: len(name) for name in names}"
+  },
+  {
+    "instruction": "check if a list is sorted",
+    "response": "is_sorted = all(x <= y for x, y in zip(items, items[1:]))"
+  },
+  {
+    "instruction": "sum the digits of a number",
+    "response": "total = sum(int(d) for d in str(n))"
+  },
+  {
+    "instruction": "keep only words starting with a vowel",
+    "response": "words = [w for w in words if w[0].lower() in 'aeiou']"
+  },
+  {
+    "instruction": "print a triangle of stars",
+    "response": "for i in range(1, 6):\n    print('*' * i)"
+  },
+  {
+    "instruction": "round a price to two decimals",
+    "response": "price = round(price, 2)"
+  },
+  {
+    "instruction": "compute the factorial of a number with a loop",
+    "response": "result = 1\nfor i in range(2, n + 1):\n    result *= i"
+  },
+  {
+    "instruction": "count occurrences of each letter",
+    "response": "from collections import Counter\ncounts = Counter(text)"
+  },
+  {
+    "instruction": "convert celsius list to fahrenheit",
+    "response": "fahrenheit = [c * 9 / 5 + 32 for c in celsius]"
+  },
+  {
+    "instruction": "find common elements of two lists",
+    "response": "common = list(set(a) & set(b))"
+  },
+  {
+    "instruction": "pad a number with leading zeros",
+    "response": "padded = str(n).zfill(5)"
+  },
+  {
+    "instruction": "split a list into pairs",
+    "response": "pairs = [items[i:i + 2] for i in range(0, len(items), 2)]"
+  },
+  {
+    "instruction": "check if a number is a perfect square",
+    "response": "is_square = int(n ** 0.5) ** 2 == n"
+  },
+  {
+    "instruction": "remove duplicates while keeping order",
+    "response": "unique = list(dict.fromkeys(items))"
+  },
+  {
+    "instruction": "compute compound interest",
+    "response": "amount = principal * (1 + rate) ** years"
+  },
+  {
+    "instruction": "print numbers from 10 down to 1",
+    "response": "for i in range(10, 0, -1):\n    print(i)"
+  }
+]

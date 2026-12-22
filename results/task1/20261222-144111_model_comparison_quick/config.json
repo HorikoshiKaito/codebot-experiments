@@ -1,0 +1,81 @@
+{
+  "config": {
+    "seed": 0,
+    "prompt_format": "### Instruction:\\n{instruction}\\n\\n### Response:\\n (ch03/03_sft.py と同じ)",
+    "add_max_new_tokens": 32,
+    "add_samples": 2,
+    "sample_temperature": 1.0,
+    "code_max_new_tokens": 200,
+    "code_samples": 1,
+    "n_tinycodes_loss_docs": 20,
+    "n_tinycodes_gen_prompts": 10,
+    "n_sft_code_items": 10,
+    "addition_set_seed": 1234,
+    "tinycodes_sample_seed": 0,
+    "scorers": {
+      "strict": "応答.strip() == str(正解)",
+      "last_number": "応答中の最後の整数 == 正解（書籍の報酬関数と同じ規則。応答部分のみで判定）",
+      "contains": "応答中のいずれかの整数 == 正解"
+    },
+    "syntax_check": "ast.parse（実行はしない）。code_like = 名前/定数だけの式ではない",
+    "loss": "交差エントロピー（自然対数, トークン平均）。LM損失は文書頭に<|endoftext|>を置き文書+終了トークンを予測。SFT損失はプロンプトをマスクし応答+終了トークンを予測。文脈長256で切り詰め。",
+    "data_sizes": {
+      "addition": {
+        "in81": 10,
+        "zero": 10,
+        "d2_d1": 10,
+        "d2_d2": 10,
+        "d3_d3": 10,
+        "in81_spaced": 10
+      },
+      "loss": {
+        "lm_tinycodes(in)": 20,
+        "lm_ood_near": 30,
+        "lm_ood_far": 20,
+        "sft_addition81(in)": 81,
+        "sft_code(in)": 528,
+        "sft_chat(in)": 483,
+        "sft_addition_ood": 40,
+        "sft_code_ood": 30
+      },
+      "syntax": {
+        "cont_tinycodes(in)": 10,
+        "cont_ood_near": 30,
+        "cont_ood_far": 20,
+        "inst_sft_code(in)": 10,
+        "inst_ood": 30
+      }
+    },
+    "models": {
+      "pretrain": {
+        "path": "/home/kaito/LLMensyuu/codebot-experiments/external/dlfs6/codebot/model_pretrain.pt",
+        "sha256": "3e32e4103c5d58a89bed032b2c497e86eb26c58dd0ca42eeef7565d5910a3ecb"
+      },
+      "sft": {
+        "path": "/home/kaito/LLMensyuu/codebot-experiments/external/dlfs6/codebot/model_sft.pt",
+        "sha256": "8d3f09b5737e0fbd27c25e337e0f69373ff29e1c2aecf24c1323ca41a8354f14"
+      },
+      "grpo": {
+        "path": "/home/kaito/LLMensyuu/codebot-experiments/external/dlfs6/codebot/model_grpo.pt",
+        "sha256": "e89848d846fe1a8bac5651dfac0c454685f401addbaaf340cf6ac8e9d939832d"
+      }
+    }
+  },
+  "env": {
+    "timestamp": "2026-12-22T14:41:12+09:00",
+    "python": "3.12.3",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "torch": "2.9.1+cu128",
+    "numpy": "1.26.4",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "experiment_repo_commit": null,
+    "experiment_repo_dirty": true,
+    "dlfs6_commit": "c9b6e2ed531b08dd9f451a091a34e9645148e2e2",
+    "argv": [
+      "task1/eval_models.py",
+      "--quick"
+    ]
+  }
+}

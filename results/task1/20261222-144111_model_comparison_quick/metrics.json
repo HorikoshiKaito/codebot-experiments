@@ -1,0 +1,1123 @@
+{
+  "reference": {
+    "tinycodes_all_docs_syntax_ok": 0.8888990657629603,
+    "sft_code_responses_syntax_ok": 1.0,
+    "ood_code_syntax_ok": 1.0,
+    "tinycodes_n_docs": 21836
+  },
+  "models": {
+    "pretrain": {
+      "loss": {
+        "lm_tinycodes(in)": {
+          "loss": 0.5721806219660762,
+          "n_tokens": 2293
+        },
+        "lm_ood_near": {
+          "loss": 2.8918682702552663,
+          "n_tokens": 2614
+        },
+        "lm_ood_far": {
+          "loss": 1.7456084886164527,
+          "n_tokens": 1555
+        },
+        "sft_addition81(in)": {
+          "loss": 9.037318268207589,
+          "n_tokens": 198
+        },
+        "sft_code(in)": {
+          "loss": 2.7123135373657337,
+          "n_tokens": 8882
+        },
+        "sft_chat(in)": {
+          "loss": 4.784614637683487,
+          "n_tokens": 14555
+        },
+        "sft_addition_ood": {
+          "loss": 8.291837112426759,
+          "n_tokens": 125
+        },
+        "sft_code_ood": {
+          "loss": 2.716981405426381,
+          "n_tokens": 601
+        }
+      },
+      "addition": {
+        "in81": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "zero": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.1,
+            "contains": 0.1,
+            "eos_rate": 0.9
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.1,
+              "std": 0.1414213562373095,
+              "min": 0.0,
+              "max": 0.2,
+              "per_rep": [
+                0.2,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.1,
+              "std": 0.1414213562373095,
+              "min": 0.0,
+              "max": 0.2,
+              "per_rep": [
+                0.2,
+                0.0
+              ]
+            }
+          }
+        },
+        "d2_d1": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 0.9
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d2_d2": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d3_d3": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "in81_spaced": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 0.5
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "syntax": {
+        "cont_tinycodes(in)": {
+          "greedy": {
+            "syntax_ok": 0.5,
+            "syntax_ok_and_code_like": 0.5,
+            "eos_rate": 0.8,
+            "syntax_ok_among_eos": 0.625
+          },
+          "sample0": {
+            "syntax_ok": 0.4,
+            "syntax_ok_and_code_like": 0.4,
+            "eos_rate": 0.9,
+            "syntax_ok_among_eos": 0.4444444444444444
+          },
+          "sampled_summary": {
+            "mean": 0.4,
+            "std": 0.0
+          }
+        },
+        "cont_ood_near": {
+          "greedy": {
+            "syntax_ok": 0.7333333333333333,
+            "syntax_ok_and_code_like": 0.7333333333333333,
+            "eos_rate": 0.9,
+            "syntax_ok_among_eos": 0.7777777777777778
+          },
+          "sample0": {
+            "syntax_ok": 0.26666666666666666,
+            "syntax_ok_and_code_like": 0.26666666666666666,
+            "eos_rate": 0.7666666666666667,
+            "syntax_ok_among_eos": 0.34782608695652173
+          },
+          "sampled_summary": {
+            "mean": 0.26666666666666666,
+            "std": 0.0
+          }
+        },
+        "cont_ood_far": {
+          "greedy": {
+            "syntax_ok": 0.55,
+            "syntax_ok_and_code_like": 0.55,
+            "eos_rate": 0.8,
+            "syntax_ok_among_eos": 0.6875
+          },
+          "sample0": {
+            "syntax_ok": 0.6,
+            "syntax_ok_and_code_like": 0.6,
+            "eos_rate": 0.9,
+            "syntax_ok_among_eos": 0.6666666666666666
+          },
+          "sampled_summary": {
+            "mean": 0.6,
+            "std": 0.0
+          }
+        },
+        "inst_sft_code(in)": {
+          "greedy": {
+            "syntax_ok": 0.8,
+            "syntax_ok_and_code_like": 0.0,
+            "eos_rate": 0.8,
+            "syntax_ok_among_eos": 1.0
+          },
+          "sample0": {
+            "syntax_ok": 1.0,
+            "syntax_ok_and_code_like": 0.4,
+            "eos_rate": 0.9,
+            "syntax_ok_among_eos": 1.0
+          },
+          "sampled_summary": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "inst_ood": {
+          "greedy": {
+            "syntax_ok": 0.9333333333333333,
+            "syntax_ok_and_code_like": 0.1,
+            "eos_rate": 0.8333333333333334,
+            "syntax_ok_among_eos": 1.0
+          },
+          "sample0": {
+            "syntax_ok": 0.8333333333333334,
+            "syntax_ok_and_code_like": 0.13333333333333333,
+            "eos_rate": 0.9,
+            "syntax_ok_among_eos": 0.9259259259259259
+          },
+          "sampled_summary": {
+            "mean": 0.8333333333333334,
+            "std": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 37.58770561218262
+    },
+    "sft": {
+      "loss": {
+        "lm_tinycodes(in)": {
+          "loss": 1.357187486557892,
+          "n_tokens": 2293
+        },
+        "lm_ood_near": {
+          "loss": 3.6524408890622757,
+          "n_tokens": 2614
+        },
+        "lm_ood_far": {
+          "loss": 1.9430252823415677,
+          "n_tokens": 1555
+        },
+        "sft_addition81(in)": {
+          "loss": 0.40656895819355293,
+          "n_tokens": 198
+        },
+        "sft_code(in)": {
+          "loss": 0.03338007399501229,
+          "n_tokens": 8882
+        },
+        "sft_chat(in)": {
+          "loss": 0.01894414232189091,
+          "n_tokens": 14555
+        },
+        "sft_addition_ood": {
+          "loss": 5.311274620056152,
+          "n_tokens": 125
+        },
+        "sft_code_ood": {
+          "loss": 1.982080110495975,
+          "n_tokens": 601
+        }
+      },
+      "addition": {
+        "in81": {
+          "greedy": {
+            "strict": 0.8,
+            "last_number": 0.8,
+            "contains": 0.8,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.6499999999999999,
+              "std": 0.07071067811865474,
+              "min": 0.6,
+              "max": 0.7,
+              "per_rep": [
+                0.7,
+                0.6
+              ]
+            },
+            "last_number": {
+              "mean": 0.6499999999999999,
+              "std": 0.07071067811865474,
+              "min": 0.6,
+              "max": 0.7,
+              "per_rep": [
+                0.7,
+                0.6
+              ]
+            },
+            "contains": {
+              "mean": 0.6499999999999999,
+              "std": 0.07071067811865474,
+              "min": 0.6,
+              "max": 0.7,
+              "per_rep": [
+                0.7,
+                0.6
+              ]
+            }
+          }
+        },
+        "zero": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d2_d1": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d2_d2": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d3_d3": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "in81_spaced": {
+          "greedy": {
+            "strict": 0.4,
+            "last_number": 0.4,
+            "contains": 0.4,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.30000000000000004,
+              "std": 0.1414213562373095,
+              "min": 0.2,
+              "max": 0.4,
+              "per_rep": [
+                0.4,
+                0.2
+              ]
+            },
+            "last_number": {
+              "mean": 0.4,
+              "std": 0.1414213562373095,
+              "min": 0.3,
+              "max": 0.5,
+              "per_rep": [
+                0.5,
+                0.3
+              ]
+            },
+            "contains": {
+              "mean": 0.4,
+              "std": 0.1414213562373095,
+              "min": 0.3,
+              "max": 0.5,
+              "per_rep": [
+                0.5,
+                0.3
+              ]
+            }
+          }
+        }
+      },
+      "syntax": {
+        "cont_tinycodes(in)": {
+          "greedy": {
+            "syntax_ok": 0.8,
+            "syntax_ok_and_code_like": 0.8,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.8
+          },
+          "sample0": {
+            "syntax_ok": 0.5,
+            "syntax_ok_and_code_like": 0.5,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.5
+          },
+          "sampled_summary": {
+            "mean": 0.5,
+            "std": 0.0
+          }
+        },
+        "cont_ood_near": {
+          "greedy": {
+            "syntax_ok": 0.8,
+            "syntax_ok_and_code_like": 0.8,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.8
+          },
+          "sample0": {
+            "syntax_ok": 0.6333333333333333,
+            "syntax_ok_and_code_like": 0.6333333333333333,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.6333333333333333
+          },
+          "sampled_summary": {
+            "mean": 0.6333333333333333,
+            "std": 0.0
+          }
+        },
+        "cont_ood_far": {
+          "greedy": {
+            "syntax_ok": 0.55,
+            "syntax_ok_and_code_like": 0.55,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.55
+          },
+          "sample0": {
+            "syntax_ok": 0.5,
+            "syntax_ok_and_code_like": 0.5,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.5
+          },
+          "sampled_summary": {
+            "mean": 0.5,
+            "std": 0.0
+          }
+        },
+        "inst_sft_code(in)": {
+          "greedy": {
+            "syntax_ok": 1.0,
+            "syntax_ok_and_code_like": 1.0,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 1.0
+          },
+          "sample0": {
+            "syntax_ok": 1.0,
+            "syntax_ok_and_code_like": 1.0,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 1.0
+          },
+          "sampled_summary": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "inst_ood": {
+          "greedy": {
+            "syntax_ok": 0.8666666666666667,
+            "syntax_ok_and_code_like": 0.8666666666666667,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.8666666666666667
+          },
+          "sample0": {
+            "syntax_ok": 0.7,
+            "syntax_ok_and_code_like": 0.7,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.7
+          },
+          "sampled_summary": {
+            "mean": 0.7,
+            "std": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 14.322157859802246
+    },
+    "grpo": {
+      "loss": {
+        "lm_tinycodes(in)": {
+          "loss": 1.3872900944945596,
+          "n_tokens": 2293
+        },
+        "lm_ood_near": {
+          "loss": 3.673521349789445,
+          "n_tokens": 2614
+        },
+        "lm_ood_far": {
+          "loss": 1.9463333178946443,
+          "n_tokens": 1555
+        },
+        "sft_addition81(in)": {
+          "loss": 0.45889305691628696,
+          "n_tokens": 198
+        },
+        "sft_code(in)": {
+          "loss": 0.033744688456033275,
+          "n_tokens": 8882
+        },
+        "sft_chat(in)": {
+          "loss": 0.018890105571347626,
+          "n_tokens": 14555
+        },
+        "sft_addition_ood": {
+          "loss": 7.680335262298584,
+          "n_tokens": 125
+        },
+        "sft_code_ood": {
+          "loss": 1.9625770335586217,
+          "n_tokens": 601
+        }
+      },
+      "addition": {
+        "in81": {
+          "greedy": {
+            "strict": 1.0,
+            "last_number": 1.0,
+            "contains": 1.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "per_rep": [
+                1.0,
+                1.0
+              ]
+            },
+            "last_number": {
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "per_rep": [
+                1.0,
+                1.0
+              ]
+            },
+            "contains": {
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0,
+              "per_rep": [
+                1.0,
+                1.0
+              ]
+            }
+          }
+        },
+        "zero": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d2_d1": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d2_d2": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "d3_d3": {
+          "greedy": {
+            "strict": 0.0,
+            "last_number": 0.0,
+            "contains": 0.0,
+            "eos_rate": 0.8
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "last_number": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            },
+            "contains": {
+              "mean": 0.0,
+              "std": 0.0,
+              "min": 0.0,
+              "max": 0.0,
+              "per_rep": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "in81_spaced": {
+          "greedy": {
+            "strict": 0.2,
+            "last_number": 0.2,
+            "contains": 0.2,
+            "eos_rate": 1.0
+          },
+          "sampled": {
+            "strict": {
+              "mean": 0.25,
+              "std": 0.07071067811865474,
+              "min": 0.2,
+              "max": 0.3,
+              "per_rep": [
+                0.3,
+                0.2
+              ]
+            },
+            "last_number": {
+              "mean": 0.3,
+              "std": 0.0,
+              "min": 0.3,
+              "max": 0.3,
+              "per_rep": [
+                0.3,
+                0.3
+              ]
+            },
+            "contains": {
+              "mean": 0.3,
+              "std": 0.0,
+              "min": 0.3,
+              "max": 0.3,
+              "per_rep": [
+                0.3,
+                0.3
+              ]
+            }
+          }
+        }
+      },
+      "syntax": {
+        "cont_tinycodes(in)": {
+          "greedy": {
+            "syntax_ok": 0.7,
+            "syntax_ok_and_code_like": 0.7,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.7
+          },
+          "sample0": {
+            "syntax_ok": 0.5,
+            "syntax_ok_and_code_like": 0.5,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.5
+          },
+          "sampled_summary": {
+            "mean": 0.5,
+            "std": 0.0
+          }
+        },
+        "cont_ood_near": {
+          "greedy": {
+            "syntax_ok": 0.7,
+            "syntax_ok_and_code_like": 0.7,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.7
+          },
+          "sample0": {
+            "syntax_ok": 0.5333333333333333,
+            "syntax_ok_and_code_like": 0.5333333333333333,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.5333333333333333
+          },
+          "sampled_summary": {
+            "mean": 0.5333333333333333,
+            "std": 0.0
+          }
+        },
+        "cont_ood_far": {
+          "greedy": {
+            "syntax_ok": 0.5,
+            "syntax_ok_and_code_like": 0.5,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.5
+          },
+          "sample0": {
+            "syntax_ok": 0.5,
+            "syntax_ok_and_code_like": 0.5,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.5
+          },
+          "sampled_summary": {
+            "mean": 0.5,
+            "std": 0.0
+          }
+        },
+        "inst_sft_code(in)": {
+          "greedy": {
+            "syntax_ok": 1.0,
+            "syntax_ok_and_code_like": 1.0,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 1.0
+          },
+          "sample0": {
+            "syntax_ok": 1.0,
+            "syntax_ok_and_code_like": 1.0,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 1.0
+          },
+          "sampled_summary": {
+            "mean": 1.0,
+            "std": 0.0
+          }
+        },
+        "inst_ood": {
+          "greedy": {
+            "syntax_ok": 0.8,
+            "syntax_ok_and_code_like": 0.8,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.8
+          },
+          "sample0": {
+            "syntax_ok": 0.7,
+            "syntax_ok_and_code_like": 0.7,
+            "eos_rate": 1.0,
+            "syntax_ok_among_eos": 0.7
+          },
+          "sampled_summary": {
+            "mean": 0.7,
+            "std": 0.0
+          }
+        }
+      },
+      "elapsed_sec": 20.05915594100952
+    }
+  }
+}
