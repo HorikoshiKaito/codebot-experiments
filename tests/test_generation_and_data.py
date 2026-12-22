@@ -83,3 +83,13 @@ def test_ood_instructions_not_in_sft():
     for x in D.load_ood_instructions():
         assert x["instruction"].lower() not in insts
         assert D.check_syntax(x["response"])["code_like"]
+
+
+def test_cached_tokenizer_matches_raw():
+    raw, cached = load_tokenizer(cache=False), load_tokenizer(cache=True)
+    texts = [format_prompt("1+2="), "print('hi')<|endoftext|>", "12 13", "", format_prompt("1+2=")]
+    for t in texts:
+        a, b = raw.encode(t), cached.encode(t)
+        assert a == b
+        b.append(-1)  # 返り値を変更してもキャッシュは壊れない
+        assert cached.encode(t) == a

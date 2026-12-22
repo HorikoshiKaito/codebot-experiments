@@ -130,6 +130,7 @@ def main():
           "sft_model": args.sft_model, "sft_model_sha256": sha256_file(args.sft_model), "train_on": args.train_on,
           "grad_clip": 1.0}
     set_seed(args.seed)
+    torch.set_num_threads(4)  # 並列実行時の CPU スレッドの奪い合いを避ける（GPU で計算するので結果には影響しない）
     name = args.name or f"grpo_{args.reward}_seed{args.seed}"
     run_dir = make_run_dir("task2", name)
     save_json({"hparams": hp, "env": environment_info()}, run_dir / "config.json")

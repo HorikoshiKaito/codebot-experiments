@@ -59,8 +59,24 @@ def set_seed(seed: int) -> None:
     torch.backends.cudnn.benchmark = False
 
 
-def load_tokenizer() -> BPETokenizer:
-    return BPETokenizer.load_from(str(TOKENIZER_PATH))
+def load_tokenizer(cache: bool = True) -> BPETokenizer:
+    """トークナイザを読み込む。cache=True ではエンコード結果をメモ化する。
+
+    書籍の BPETokenizer.encode は純 Python で全マージ規則を順に適用するため遅い
+    （GRPO では毎 iter 数百回呼ばれる）。同じ文字列には同じ結果を返す純関数なので、
+    メモ化しても結果は変わらない（tests で一致を確認）。
+    """
+    tok = BPETokenizer.load_from(str(TOKENIZER_PATH))
+    if cache:
+        from functools import lru_cache
+        raw = tok.encode
+
+        @lru_cache(maxsize=200_000)
+        def _enc(text):
+            return tuple(raw(text))
+
+        tok.encode = lambda input_text, show_progress=False: list(_enc(input_text))
+    return tok
 
 
 def load_model(name_or_path: str, device=None) -> GPT:
