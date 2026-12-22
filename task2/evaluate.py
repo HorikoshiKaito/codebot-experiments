@@ -156,7 +156,8 @@ def plot_curves(runs, out_dir):
     by_cond = defaultdict(list)
     for r in runs:
         if r["stage"] == "grpo" and r["dir"] is not None:
-            by_cond[r["condition"] + (f" sft{r['sft_seed']}" if r["sft_seed"] else "")].append(r)
+            cond = r["condition"].replace("(81問で学習)", " trained on all 81")  # 図のフォントに日本語がないため
+            by_cond[cond + (f" sft{r['sft_seed']}" if r["sft_seed"] else "")].append(r)
     for cond, rs in by_cond.items():
         fig, axes = plt.subplots(1, 2, figsize=(11, 4), sharey=True)
         for r in rs:

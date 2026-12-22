@@ -1,0 +1,43 @@
+{
+  "hparams": {
+    "learning_rate": 7e-06,
+    "max_iters": 500,
+    "n_update_per_generation": 2,
+    "eval_interval": 10,
+    "epsilon": 0.2,
+    "group_size": 8,
+    "batch_size": 32,
+    "temperature": 1.0,
+    "max_new_tokens": 32,
+    "reward": "last_number",
+    "seed": 2,
+    "sft_model": "/home/kaito/LLMensyuu/codebot-experiments/results/task2/20261222-154329_sft_seed2/model_sft.pt",
+    "sft_model_sha256": "434dcdeab8faff182c44b0ee22c8473d9f7f2bfad8b2cee48d721bb7d76357d8",
+    "train_on": "train",
+    "grad_clip": 1.0
+  },
+  "env": {
+    "timestamp": "2026-12-22T15:44:37+09:00",
+    "python": "3.12.3",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "torch": "2.9.1+cu128",
+    "numpy": "1.26.4",
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "experiment_repo_commit": "6fa3de493d5af72f6b77c74ecae548387ac78620",
+    "experiment_repo_dirty": true,
+    "dlfs6_commit": "c9b6e2ed531b08dd9f451a091a34e9645148e2e2",
+    "argv": [
+      "task2/train_grpo.py",
+      "--sft-model",
+      "/home/kaito/LLMensyuu/codebot-experiments/results/task2/20261222-154329_sft_seed2/model_sft.pt",
+      "--reward",
+      "last_number",
+      "--seed",
+      "2",
+      "--name",
+      "grpo_last_number_seed2_sftseed2"
+    ]
+  }
+}
