@@ -17,6 +17,10 @@ done
 # 対照: 書籍と同じく81問すべてで GRPO（評価用も学習に使う）
 jobs+=("--sft-model $SFT0/model_sft.pt --reward last_number --seed 0 --train-on all81 --name grpo_all81_last_number_seed0")
 
-printf '%s\n' "${jobs[@]}" | xargs -P 3 -I{} sh -c \
-  'uv run python task2/train_grpo.py {} > "'"$LOGDIR"'/$(echo "{}" | tr -c "a-zA-Z0-9_" "_" | tail -c 80).log" 2>&1'
+run_one() {
+  local name; name=$(echo "$*" | tr -c 'a-zA-Z0-9_\n' '_' | tail -c 60)
+  uv run python task2/train_grpo.py "$@" > "$LOGDIR/$name.log" 2>&1
+}
+export -f run_one; export LOGDIR
+printf '%s\n' "${jobs[@]}" | xargs -P 3 -L 1 bash -c 'run_one "$@"' _
 echo "all GRPO runs done"
