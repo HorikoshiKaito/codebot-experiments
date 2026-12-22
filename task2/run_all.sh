@@ -1,5 +1,5 @@
 #!/bin/bash
-# 課題2 の実験一式。GRPO は同時に3本まで並列で実行する（1本 約10分 @ RTX 4060）。
+# 課題2 の実験一式。GRPO を順に実行する（1本 約5分 @ RTX 4060。8GB GPU では並列にすると逆に遅い。PARALLEL=n で並列数を指定可）。
 # 使い方: bash task2/run_all.sh <SFT seed0 の run dir>
 #   SFT seed0 が無ければ先に: uv run python task2/train_sft.py --seed 0
 set -euo pipefail
@@ -22,5 +22,5 @@ run_one() {
   uv run python task2/train_grpo.py "$@" > "$LOGDIR/$name.log" 2>&1
 }
 export -f run_one; export LOGDIR
-printf '%s\n' "${jobs[@]}" | xargs -P 3 -L 1 bash -c 'run_one "$@"' _
+printf '%s\n' "${jobs[@]}" | xargs -P "${PARALLEL:-1}" -L 1 bash -c 'run_one "$@"' _
 echo "all GRPO runs done"
