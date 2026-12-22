@@ -47,7 +47,7 @@ uv run python task1/eval_models.py           # → results/task1/<日時>_model_
 # 課題2
 uv run python task2/split.py                 # 分割（コミット済みの split.json と同じものが出る）
 uv run python task2/train_sft.py --seed 0    # 約2分 → results/task2/<日時>_sft_seed0/
-bash task2/run_all.sh results/task2/<日時>_sft_seed0   # GRPO 10本（1本 約10分、3並列）
+bash task2/run_all.sh results/task2/<日時>_sft_seed0   # GRPO 10本（1本 約3.5分、逐次）
 bash task2/run_sft_seeds.sh                  # SFT seed 1,2 と GRPO
 uv run python task2/evaluate.py              # → results/task2/<日時>_summary/table.md
 ```
