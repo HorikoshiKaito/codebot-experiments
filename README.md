@@ -5,12 +5,7 @@
 - **課題1**：配布モデル3つ（事前学習・SFT・GRPO）を同じ条件で比較（損失・足し算の正答率・生成コードの構文の正しさ。学習データ内／外）
 - **課題2**：足し算81問を学習用61問・評価用20問に分け、評価用を除いて SFT・GRPO をやり直し、学習に使っていない問題への GRPO の効果を測る（拡張：報酬関数 × 3シード）
 
-| 文書 | 内容 |
-|---|---|
-| [`docs/task1_results.md`](docs/task1_results.md) | 課題1 結果の表と考察 |
-| [`docs/task2_plan.md`](docs/task2_plan.md) | 課題2 目的・仮説（**実験前に記述してコミット**） |
-| [`docs/task2_report.md`](docs/task2_report.md) | 課題2 レポート |
-| [`docs/ai_usage.md`](docs/ai_usage.md) | AI の利用記録 |
+このリポジトリには実験に使ったコードと入力データだけを置く。実験の出力（`results/`）とレポートは含めない。
 
 ## 構成
 
@@ -29,7 +24,7 @@ task2/run_all.sh         GRPO 一式（報酬3種 × seed 0,1,2 + 81問対照）
 task2/run_sft_seeds.sh   SFT seed 1,2 → GRPO
 task2/evaluate.py        課題2 の最終評価・表・図 → results/task2/<日時>_summary/
 tests/                   評価コード・学習コードのテスト（pytest）
-results/                 実験の出力（実行ごとに別ディレクトリ。config.json にシード・コミット・環境を記録）
+results/                 実験の出力（実行時に作られる。git には含めない）。実行ごとに別ディレクトリで、config.json にシード・コミット・環境を記録
 ```
 
 ## 再現手順
@@ -39,9 +34,9 @@ results/                 実験の出力（実行ごとに別ディレクトリ�
 
 ```bash
 ./setup.sh                                   # 公式リポジトリ c9b6e2e を external/dlfs6 に取得し、配布モデル3つを取得
-uv run pytest                                # テスト（28件）
+uv run pytest                                # テスト（29件）
 
-# 課題1（約10分）
+# 課題1（約7分）
 uv run python task1/eval_models.py           # → results/task1/<日時>_model_comparison/table.md
 
 # 課題2
@@ -54,9 +49,12 @@ uv run python task2/evaluate.py              # → results/task2/<日時>_summar
 
 注意：
 - PyTorch は 2.9.1 に固定している（2.16 + CUDA13 版は WSL2 のドライバで `torch.cuda.is_available()` がセグフォルトした）。
-- 配布モデルの SHA-256 は `results/task1/*/config.json` に記録している。
+- 配布モデルの SHA-256（`setup.sh` の最後に表示される）：
+  - model_pretrain.pt `3e32e4103c5d58a89bed032b2c497e86eb26c58dd0ca42eeef7565d5910a3ecb`
+  - model_sft.pt `8d3f09b5737e0fbd27c25e337e0f69373ff29e1c2aecf24c1323ca41a8354f14`
+  - model_grpo.pt `e89848d846fe1a8bac5651dfac0c454685f401addbaaf340cf6ac8e9d939832d`
 - シードを固定しても、GPU の演算順序の違いで別環境では結果が完全一致しないことがある。
-- `*.pt` は容量が大きいので git に含めない（`results/` のログ・表・生成サンプルは含める）。
+- `*.pt` と `results/` は git に含めない。
 
 ## ライセンス
 
